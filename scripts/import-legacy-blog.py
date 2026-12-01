@@ -51,6 +51,7 @@ ALIASES={
     '/services/childhood/':'/services/pediatric-dentist-milwaukee/',
     '/services/clear-aligner-therapy/':'/services/clear-aligner-therapy-milwaukee/',
     '/services/implants/':'/services/dental-implants-milwaukee/',
+    '/about/':'/team/about/',
 }
 changes=[]; missing_images=[]; heading_changes=[]
 def href_value(href):

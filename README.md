@@ -129,3 +129,7 @@ Bryan authorized a short factual interim page at `/privacy-policy/` and publicat
 ## November 16 duplicate URL consolidation
 
 Bryan authorized permanent redirects from `/services/` to `/dental-services/` and `/cherry-payment-plan/` to `/cherry-financing/`. Both slash variants are matched exactly in `public/_redirects`; no `/services/*` wildcard is used. The two duplicate data records are retired so Astro emits no source HTML and the generated sitemap lists only the retained destinations. Nested service pages, destination content, and privacy/tracking/form/indexing settings are unchanged. Private source comparison and release evidence: `outputs/duplicate-redirects-2026-11-16/`.
+
+## December 1 About page consolidation
+
+Kyle's December 1 SEO notes asked for a permanent redirect from `/about/` to `/team/about/`, which carried the same About Us copy. Both slash variants are matched exactly in `public/_redirects`. The duplicate `about` record is retired from `src/data/core-pages.json`, so Astro emits no page for it and the generated sitemap lists only `/team/about/`. The Nitrous Oxide page link and eight old blog links that pointed at `/about/` now go straight to `/team/about/`; `scripts/import-legacy-blog.py` carries the same alias so a regenerated blog keeps them. Article text is unchanged. The OperaDDS patient forms link was checked the same day: the header, homepage, First Appointment, Contact and Appointment all use the single `practice.forms` address, which loaded its forms page.
