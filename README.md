@@ -137,3 +137,7 @@ Kyle's December 1 SEO notes asked for a permanent redirect from `/about/` to `/t
 ## December 2 practice age wording
 
 Kyle confirmed on December 2 that 1993 is the only founding date the agency can support and asked for "over 30 years" in place of the earlier 40- and 25-year practice claims. The About, Why Choose Us, Nitrous Oxide, office, no-prep veneers and dental implants pages, the homepage intro and both PPC landing pages now use that wording. Individual dentists' years in practice (including Dr. Crego's 40) and the dated historical blog posts are unchanged.
+
+## December 2 First Appointment page
+
+Sine's First Appointment copy, approved by Kyle on December 2, replaces the earlier page text inside the existing interior template. It carries her title, description, H1, intro and four sections (What to Expect, What If I Am Nervous?, Open Patient Forms, Request an Appointment), with Kyle's heading capitalization applied. Links are site-relative; the forms button keeps the shared OperaDDS address. The forms and request sections now sit in the page copy, so the separate forms panel that followed it was removed to avoid repeating them. The 60-minute focused exam, the new-patient number and the comfort options come from the approved copy. The homepage photo badge also now reads 30+ years, which the earlier practice-age pass missed.
