@@ -133,3 +133,7 @@ Bryan authorized permanent redirects from `/services/` to `/dental-services/` an
 ## December 1 About page consolidation
 
 Kyle's December 1 SEO notes asked for a permanent redirect from `/about/` to `/team/about/`, which carried the same About Us copy. Both slash variants are matched exactly in `public/_redirects`. The duplicate `about` record is retired from `src/data/core-pages.json`, so Astro emits no page for it and the generated sitemap lists only `/team/about/`. The Nitrous Oxide page link and eight old blog links that pointed at `/about/` now go straight to `/team/about/`; `scripts/import-legacy-blog.py` carries the same alias so a regenerated blog keeps them. Article text is unchanged. The OperaDDS patient forms link was checked the same day: the header, homepage, First Appointment, Contact and Appointment all use the single `practice.forms` address, which loaded its forms page.
+
+## December 2 practice age wording
+
+Kyle confirmed on December 2 that 1993 is the only founding date the agency can support and asked for "over 30 years" in place of the earlier 40- and 25-year practice claims. The About, Why Choose Us, Nitrous Oxide, office, no-prep veneers and dental implants pages, the homepage intro and both PPC landing pages now use that wording. Individual dentists' years in practice (including Dr. Crego's 40) and the dated historical blog posts are unchanged.
