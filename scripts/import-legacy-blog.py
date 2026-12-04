@@ -125,6 +125,9 @@ posts = [post for post in posts if post['path'] not in redirected_posts]
 for post in posts:
     if post['path'] in ADJUSTMENTS['coverImages']:
         post['image'] = ADJUSTMENTS['coverImages'][post['path']]
+    for change in ADJUSTMENTS.get('textReplacements',{}).get(post['path'],[]):
+        assert post['html'].count(change['from'])==1, post['path']
+        post['html'] = post['html'].replace(change['from'],change['to'])
 archives=[{'path':'blog','title':'Patient Education','type':'all','posts':[p['path'] for p in posts]}]
 redirected_archives = []
 for kind, filename, field in [('category','category-sitemap.xml','categories'),('tag','post_tag-sitemap.xml','tags')]:

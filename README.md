@@ -141,3 +141,7 @@ Kyle confirmed on December 2 that 1993 is the only founding date the agency can 
 ## December 2 First Appointment page
 
 Sine's First Appointment copy, approved by Kyle on December 2, replaces the earlier page text inside the existing interior template. It carries her title, description, H1, intro and four sections (What to Expect, What If I Am Nervous?, Open Patient Forms, Request an Appointment), with Kyle's heading capitalization applied. Links are site-relative; the forms button keeps the shared OperaDDS address. The forms and request sections now sit in the page copy, so the separate forms panel that followed it was removed to avoid repeating them. The 60-minute focused exam, the new-patient number and the comfort options come from the approved copy. The homepage photo badge also now reads 30+ years, which the earlier practice-age pass missed.
+
+## December 4 crown article timing and payment page links
+
+Sine asked on December 4 for the one-visit crown article to match the upcoming Same-Day Crowns page. In its What to Expect section, the "a few hours" sentence now reads "Plan for about two hours for your appointment." `src/data/blog-migration-adjustments.json` records the replacement under `textReplacements` so `scripts/import-legacy-blog.py` keeps it on regeneration. On `/payment/`, the related-links block now follows the page content and sits just above the closing section, matching the other interior pages.

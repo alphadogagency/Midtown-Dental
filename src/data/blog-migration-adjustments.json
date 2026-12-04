@@ -9,5 +9,13 @@
   },
   "redirectedPosts": {
     "how-to-find-the-best-cosmetic-dentist-in-wauwatosa-what-to-look-for": "/services/cosmetic-dentistry-milwaukee/"
+  },
+  "textReplacements": {
+    "same-day-crowns-in-wauwatosa-fast-restorations-in-one-visit": [
+      {
+        "from": "The whole appointment typically runs a few hours, but you leave with a permanent crown, not a placeholder.",
+        "to": "Plan for about two hours for your appointment. You leave with a permanent crown, not a placeholder."
+      }
+    ]
   }
 }
