@@ -145,3 +145,14 @@ Sine's First Appointment copy, approved by Kyle on December 2, replaces the earl
 ## December 4 crown article timing and payment page links
 
 Sine asked on December 4 for the one-visit crown article to match the upcoming Same-Day Crowns page. In its What to Expect section, the "a few hours" sentence now reads "Plan for about two hours for your appointment." `src/data/blog-migration-adjustments.json` records the replacement under `textReplacements` so `scripts/import-legacy-blog.py` keeps it on regeneration. On `/payment/`, the related-links block now follows the page content and sits just above the closing section, matching the other interior pages.
+
+## December 9 Same-Day Crowns, Emergency Dentistry and veneers updates
+
+Four approved items were published together on December 9.
+
+- Same-Day Crowns: Sine's December 3 copy replaces the earlier text on `/services/cerec-crown-milwaukee/` inside the existing service template, with her title, description, H1, intro and eight sections, site-relative links and both patient phone numbers as supplied. Kenny approved the copy and SEO on December 7.
+- Emergency Dentistry: new page at `/services/emergency-dentistry/` from Sine's December 7 files, which carry Dr. Russell's feedback and the after-hours number. Kyle approved it on December 7 and asked for the after-hours number to be formatted the same way in both places; both read (262) 389-1756. The page is listed in the service catalog and under General & family care in the header menu. The Contact page details panel links to it with "Need emergency dental care? See who to call." between the phone numbers and the email address.
+- No-Prep Veneers: the intro under the H1 uses Sine's December 7 paragraph, approved by Kyle. URL, button and meta description are unchanged.
+- Cosmetic Dentistry: in Treatment and Procedure, "placing porcelain veneers" now reads "placing no-prep veneers" and links to the veneers page.
+
+Not included: the Pediatric Dentistry update (final files and approval still outstanding) and a redirect for `/Dental`, which is absent from the November 2 crawl and the Wayback Machine.
