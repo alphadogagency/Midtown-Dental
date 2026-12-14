@@ -160,3 +160,5 @@ Not included: the Pediatric Dentistry update (final files and approval still out
 ## December 14 Pediatric Dentistry page
 
 Sine's December 9 copy replaces the earlier text on `/services/pediatric-dentist-milwaukee/` inside the existing service template, with her title, H1, intro, services list (including fluoride treatments, white fillings and stainless steel crowns), team section and FAQs, using site-relative links. Two changes from her files follow Kyle's December 6 feedback: the meta description is his wording, and "an associate of Dr. Laura Russell" is removed while "leads" stays. Bryan approved publishing on December 14; Kyle had not seen the final files.
+
+After reviewing the live page on December 14, Kyle asked for two items from the old page to return: the statement that Dr. Hoyme is a general dentist and not a pediatric specialist, in her team paragraph, and a membership program link in the payment FAQ next to the Financing and Payment Options link. Both were added the same day. Kyle's standing rule: lines that clarify credentials or specialties stay through rewrites unless he says otherwise.
